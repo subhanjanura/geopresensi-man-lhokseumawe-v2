@@ -116,3 +116,5 @@ export async function saveOfficeSettings() {
         alert('Konfigurasi Lokasi dan Radius berhasil diperbarui!');
     }
 }
+
+window.saveOfficeSettings = saveOfficeSettings;
