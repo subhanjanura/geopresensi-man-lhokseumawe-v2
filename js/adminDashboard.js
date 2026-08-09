@@ -186,6 +186,8 @@ export async function loadAdminUsers() {
     });
 }
 
+window.loadAdminUsers = loadAdminUsers;
+
 export async function deleteUser(userId) {
     if (!confirm('Apakah Anda yakin ingin menghapus pengguna ini dari tabel profil?')) return;
     const { error } = await supabaseClient.from('profiles').delete().eq('id', userId);
@@ -196,6 +198,8 @@ export async function deleteUser(userId) {
         await loadAdminUsers();
     }
 }
+
+window.deleteUser = deleteUser;
 
 export async function editUser(userId) {
     const { data, error } = await supabaseClient
@@ -240,6 +244,8 @@ export async function editUser(userId) {
 
     openUserModal();
 }
+
+window.editUser = editUser;
 
 export function openUserModal() {
     const modal = document.getElementById('user-modal');
