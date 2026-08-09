@@ -1,0 +1,4 @@
+export const supabaseUrl = 'https://umrtkyvjpngjdreijczl.supabase.co';
+export const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVtcnRreXZqcG5namRyZWlqY3psIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODYxMzUwMDEsImV4cCI6MjEwMTcxMTAwMX0.aX6XdnyeOUP3cQXGmBccL-d1rFdQTILOo9yeBSUygKA';
+
+export const supabaseClient = supabase.createClient(supabaseUrl, supabaseKey);
